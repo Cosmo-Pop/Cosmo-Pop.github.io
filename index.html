@@ -139,6 +139,67 @@
             padding: 1.5rem;
         }
         
+        .software-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .repo-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .repo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .repo-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .repo-card h3 a {
+            font-family: Menlo, Consolas, Monaco, 'Courier New', monospace;
+        }
+
+        .repo-card h3 a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .repo-card h3 a:hover {
+            text-decoration: underline;
+        }
+
+        .repo-card p {
+            color: #555;
+            flex-grow: 1;
+        }
+
+        .repo-meta {
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: var(--dark-color);
+        }
+
+        .repo-meta a {
+            color: var(--primary-color);
+        }
+
+        .repo-meta .lang {
+            display: inline-block;
+            background-color: var(--light-color);
+            border-radius: 12px;
+            padding: 0.15rem 0.6rem;
+            margin-right: 0.5rem;
+        }
+
         .team-section {
             text-align: center;
         }
@@ -318,6 +379,7 @@
     <nav>
         <ul>
             <li><a href="#research">Research</a></li>
+            <li><a href="#software">Software</a></li>
             <li><a href="#team">Team</a></li>
         </ul>
     </nav>
@@ -417,7 +479,38 @@
                 </div>
             </div>
         </section>
-        
+
+        <section id="software">
+            <h2>Software</h2>
+            <div class="software-grid">
+                <div class="repo-card">
+                    <h3><a href="https://github.com/Cosmo-Pop/pop-cosmos">pop-cosmos</a></h3>
+                    <p>Tools for working with the pop-cosmos galaxy population model.</p>
+                    <div class="repo-meta"><span class="lang">Python</span><a href="https://github.com/Cosmo-Pop/pop-cosmos">View on GitHub</a></div>
+                </div>
+                <div class="repo-card">
+                    <h3><a href="https://github.com/Cosmo-Pop/gmm-mi-torch">gmm-mi-torch</a></h3>
+                    <p>GPU-batched PyTorch port of GMM-MI: mutual information from Gaussian mixture models, with bootstrap error bars.</p>
+                    <div class="repo-meta"><span class="lang">Python</span><a href="https://github.com/Cosmo-Pop/gmm-mi-torch">View on GitHub</a></div>
+                </div>
+                <div class="repo-card">
+                    <h3><a href="https://github.com/Cosmo-Pop/flowfusion">flowfusion</a></h3>
+                    <p>Generative modelling using diffusion models and flow-matching.</p>
+                    <div class="repo-meta"><span class="lang">Python</span><a href="https://github.com/Cosmo-Pop/flowfusion">View on GitHub</a></div>
+                </div>
+                <div class="repo-card">
+                    <h3><a href="https://github.com/Cosmo-Pop/speculator">speculator</a></h3>
+                    <p>Neural network emulation of Stellar Population Synthesis (SPS) models for galaxy spectra and photometry.</p>
+                    <div class="repo-meta"><span class="lang">Python</span><a href="https://github.com/Cosmo-Pop/speculator">View on GitHub</a></div>
+                </div>
+                <div class="repo-card">
+                    <h3><a href="https://github.com/Cosmo-Pop/affine">affine</a></h3>
+                    <p>Parallelized affine invariant MCMC sampling implemented in TensorFlow.</p>
+                    <div class="repo-meta"><span class="lang">Python</span><a href="https://github.com/Cosmo-Pop/affine">View on GitHub</a></div>
+                </div>
+            </div>
+        </section>
+
         <section id="team" class="team-section">
             <h2>Our Team</h2>
             <div class="team-grid">
@@ -433,6 +526,12 @@
                     <p class="role">Research Associate</p>
                     <p>University of Cambridge</p>
                 </div>
+                <div class="team-member">
+                    <img src="headshots/aarna.jpeg" alt="Aarna Garg">
+                    <h3>Ms. Aarna Garg</h3>
+                    <p class="role">PhD Student</p>
+                    <p>University of Cambridge</p>
+                </div>
                  <div class="team-member">
                     <img src="headshots/joy.jpg" alt="Joy Gong">
                     <h3>Ms. Joy Gong </h3>
@@ -443,6 +542,12 @@
                     <img src="headshots/anik.jpg" alt="Anik Halder">
                     <h3>Dr. Anik Halder</h3>
                     <p class="role">Research Associate</p>
+                    <p>University of Cambridge</p>
+                </div>
+                <div class="team-member">
+                    <img src="headshots/tom.jpeg" alt="Tom Hardy">
+                    <h3>Mr. Tom Hardy</h3>
+                    <p class="role">PhD Student</p>
                     <p>University of Cambridge</p>
                 </div>
                 <div class="team-member">
